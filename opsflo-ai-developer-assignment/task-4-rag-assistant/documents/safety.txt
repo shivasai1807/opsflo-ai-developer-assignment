@@ -1,0 +1,33 @@
+MAINTENANCE SAFETY GUIDE
+
+Power Isolation
+Isolate equipment from every energy source before maintenance. This includes electrical, hydraulic, pneumatic, mechanical, thermal and stored energy.
+Use the main isolator or circuit breaker. An emergency stop button or a control switch does not isolate equipment.
+
+Lockout and Tagout Steps
+1. Inform all affected workers that the equipment will be shut down.
+2. Shut down the equipment using the normal stop procedure.
+3. Open the isolating device for each energy source.
+4. Fit a personal padlock and a tag to each isolating device. The tag shows your name, the date and the reason.
+5. Release or restrain stored energy, such as pressure, springs, capacitors and raised parts.
+6. Try to start the equipment to confirm it stays off, then return the control to off.
+7. Test electrical circuits with a voltage tester that has been checked on a known live source.
+
+Lock Removal
+Each worker fits their own lock and keeps the only key. Only the person who fitted a lock may remove it.
+Before removing locks, refit all guards, collect all tools, check that everyone is clear and tell affected workers that the equipment will restart.
+
+PPE Requirements
+Wear safety glasses and safety shoes at all times in the maintenance area.
+Wear hearing protection where noise is 85 dB or higher.
+Use insulated gloves rated for the voltage when testing electrical equipment, and check them for holes before each use.
+Wear cut-resistant gloves when handling belts or sharp metal. Do not wear gloves, loose clothing or jewellery near rotating parts.
+Use fall protection when working at a height of 1.8 metres or more.
+
+Emergency Procedures
+For electric shock, do not touch the person while they are still in contact with the source. Switch off the power first, call emergency services and give CPR if you are trained and the person is not breathing.
+For fire, raise the alarm and evacuate. Use a carbon dioxide or dry powder extinguisher on electrical fires, and never use water.
+Report every injury and near miss to the supervisor within 24 hours.
+
+Permits and Training
+Hot work, confined space entry and work on live equipment each need a written permit. Lockout and tagout training must be refreshed every 12 months.
