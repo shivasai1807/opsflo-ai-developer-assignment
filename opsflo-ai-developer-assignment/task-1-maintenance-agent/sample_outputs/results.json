@@ -1,0 +1,102 @@
+[
+    {
+        "complaint": "Motor wiring is damaged and sparking",
+        "expected_category": "Electrical",
+        "expected_priority": "High",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The issue involves motor wiring and poses a safety risk due to sparking.",
+        "category_match": true,
+        "priority_match": true
+    },
+    {
+        "complaint": "Conveyor belt is slipping and running slowly",
+        "expected_category": "Mechanical",
+        "expected_priority": "Medium",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "The conveyor belt is slipping and running slowly, indicating a mechanical performance issue.",
+        "category_match": true,
+        "priority_match": true
+    },
+    {
+        "complaint": "Temperature sensor is not showing readings",
+        "expected_category": "Sensor",
+        "expected_priority": "Medium",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "The issue involves a temperature sensor failing to provide readings, which is classified as a sensor problem with medium priority.",
+        "category_match": true,
+        "priority_match": true
+    },
+    {
+        "complaint": "Slight squeak from the door hinge",
+        "expected_category": "Mechanical",
+        "expected_priority": "Low",
+        "category": "Mechanical",
+        "priority": "Low",
+        "reason": "The complaint describes a minor noise from a moving part, which is a mechanical issue with low priority.",
+        "category_match": true,
+        "priority_match": true
+    },
+    {
+        "complaint": "Control panel has no power and the line has stopped",
+        "expected_category": "Electrical",
+        "expected_priority": "High",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The issue involves power loss in the control panel and has stopped the production line.",
+        "category_match": true,
+        "priority_match": true
+    },
+    {
+        "complaint": "Something is wrong with the machine",
+        "expected_category": "Unknown",
+        "expected_priority": "Medium",
+        "category": "Unknown",
+        "priority": "Low",
+        "reason": "The complaint is too vague to determine a specific cause or priority.",
+        "category_match": true,
+        "priority_match": false
+    },
+    {
+        "complaint": "Sensor cable is burnt",
+        "expected_category": "Sensor",
+        "expected_priority": "High",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The burnt cable represents an electrical issue and poses a serious safety risk.",
+        "category_match": false,
+        "priority_match": true
+    },
+    {
+        "complaint": "Hydraulic press is leaking oil on the floor",
+        "expected_category": "Mechanical",
+        "expected_priority": "High",
+        "category": "Mechanical",
+        "priority": "High",
+        "reason": "An oil leak on a hydraulic press involves moving parts and fluid systems presenting a potential safety risk and machine stoppage.",
+        "category_match": true,
+        "priority_match": true
+    },
+    {
+        "complaint": "Voltage fluctuations detected in panel B",
+        "expected_category": "Electrical",
+        "expected_priority": "Medium",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Voltage fluctuations in the panel relate to electrical circuits and pose a safety risk.",
+        "category_match": true,
+        "priority_match": false
+    },
+    {
+        "complaint": "Proximity sensor gives intermittent false readings",
+        "expected_category": "Sensor",
+        "expected_priority": "Medium",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "The proximity sensor is experiencing faulty readings, resulting in reduced performance.",
+        "category_match": true,
+        "priority_match": true
+    }
+]
