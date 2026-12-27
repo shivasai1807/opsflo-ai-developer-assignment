@@ -3,11 +3,11 @@ ELECTRIC MOTOR MAINTENANCE GUIDE
 Overheating Causes
 A motor overheats when it produces more heat than it can release. Common causes are overload, blocked ventilation, high ambient temperature, voltage imbalance, frequent starting and failing bearings.
 Standard motors are rated for an ambient temperature of up to 40 degrees Celsius. A voltage imbalance above 1 percent between phases raises winding temperature quickly.
-Measure the running current with a clamp meter. It must not exceed the full load current printed on the nameplate.
 
 Response to Overheating
 If the thermal overload relay trips, do not reset it repeatedly. Allow the motor to cool for at least 30 minutes, then find the cause before restarting.
 As a rule of thumb, every 10 degrees Celsius above the insulation rating halves the life of the winding insulation. Class F insulation is rated for 155 degrees Celsius.
+Measure the running current with a clamp meter. It must not exceed the full load current printed on the nameplate.
 
 Bearing Maintenance
 Grease motor bearings every 2000 operating hours, or as stated by the manufacturer. Use the same grease type as before, because mixing greases can destroy lubrication.
