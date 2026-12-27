@@ -5,13 +5,13 @@ Isolate equipment from every energy source before maintenance. This includes ele
 Use the main isolator or circuit breaker. An emergency stop button or a control switch does not isolate equipment.
 
 Lockout and Tagout Steps
-1. Inform all affected workers that the equipment will be shut down.
-2. Shut down the equipment using the normal stop procedure.
+1. Tell affected workers about the shutdown.
+2. Stop the equipment using the normal procedure.
 3. Open the isolating device for each energy source.
-4. Fit a personal padlock and a tag to each isolating device. The tag shows your name, the date and the reason.
-5. Release or restrain stored energy, such as pressure, springs, capacitors and raised parts.
-6. Try to start the equipment to confirm it stays off, then return the control to off.
-7. Test electrical circuits with a voltage tester that has been checked on a known live source.
+4. Fit your personal padlock and a tag showing your name, date and reason.
+5. Release or restrain stored energy, such as pressure, springs and capacitors.
+6. Try to start it to confirm it stays off, then return the control to off.
+7. Test circuits with a voltage tester proven on a known live source.
 
 Lock Removal
 Each worker fits their own lock and keeps the only key. Only the person who fitted a lock may remove it.
