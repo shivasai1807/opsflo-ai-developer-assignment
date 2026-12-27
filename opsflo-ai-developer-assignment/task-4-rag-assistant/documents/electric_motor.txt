@@ -1,0 +1,31 @@
+ELECTRIC MOTOR MAINTENANCE GUIDE
+
+Overheating Causes
+A motor overheats when it produces more heat than it can release. Common causes are overload, blocked ventilation, high ambient temperature, voltage imbalance, frequent starting and failing bearings.
+Standard motors are rated for an ambient temperature of up to 40 degrees Celsius. A voltage imbalance above 1 percent between phases raises winding temperature quickly.
+Measure the running current with a clamp meter. It must not exceed the full load current printed on the nameplate.
+
+Response to Overheating
+If the thermal overload relay trips, do not reset it repeatedly. Allow the motor to cool for at least 30 minutes, then find the cause before restarting.
+As a rule of thumb, every 10 degrees Celsius above the insulation rating halves the life of the winding insulation. Class F insulation is rated for 155 degrees Celsius.
+
+Bearing Maintenance
+Grease motor bearings every 2000 operating hours, or as stated by the manufacturer. Use the same grease type as before, because mixing greases can destroy lubrication.
+Do not over-grease, since excess grease churns and causes heat. A bearing housing temperature above 80 degrees Celsius needs investigation.
+Replace bearings that feel rough, have play or leave metal particles in the grease.
+
+Cooling System Checks
+Inspect the cooling system every month. Make sure the cooling fan is intact and firmly fixed to the shaft, and that the fan cover is not damaged.
+Clean dust and oil from the cooling fins and air inlets. Keep at least 100 mm of clear space in front of the air intake.
+Never run the motor with the fan cover removed.
+
+Noise Diagnosis
+Listen to the motor during each weekly round. The type of noise helps to identify the fault:
+A grinding or rumbling noise usually means worn bearings.
+A high-pitched squeal often means lack of lubrication or a slipping drive belt.
+A loud humming with no rotation points to single phasing or a jammed load. Switch off immediately.
+A rattling noise usually means a loose fan cover, fan or mounting.
+A scraping noise means the fan or rotor is touching a stationary part.
+
+Insulation Testing
+Test winding insulation resistance every 12 months with a 500 V insulation tester on motors rated up to 500 V. Disconnect the supply first. A reading below 5 megohms means the motor must be dried or repaired before use.
