@@ -8,7 +8,7 @@
 - **PostgreSQL:** replace SQLite for many users, backups and access control.
 - **Larger test set:** grow beyond 10 labelled complaints and track accuracy over time.
 - **Retries and monitoring:** alert on repeated API failures and rate limits.
-- **Web or API interface:** let machines and apps submit complaints, not only the command line.
+- **Secure the API:** add authentication, HTTPS and rate limits to `POST /complaints` before exposing it, and build a web interface on top of it.
 - **Notifications:** alert maintenance staff automatically for High priority.
 
 ## Task 4: Retrieval-Based AI Assistant

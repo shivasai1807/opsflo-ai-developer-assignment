@@ -25,6 +25,7 @@ flowchart TD
 | `classifier.py` | Calls Gemini and validates the result |
 | `database.py` | Creates, inserts and reads records |
 | `main.py` | Connects the steps |
+| `api.py` | Same steps over HTTP: `POST /complaints` |
 
 ## Task 4: Retrieval-Based AI Assistant
 

@@ -4,13 +4,13 @@ A command-line app that reads a plain-English maintenance complaint, asks Gemini
 
 ## Tech stack
 
-Python 3.11+, Google Gemini (`gemini-3.5-flash-lite`), LangChain (`langchain-google-genai`), Pydantic, SQLite, pytest.
+Python 3.11+, Google Gemini (`gemini-3.5-flash-lite`), LangChain (`langchain-google-genai`), Pydantic, SQLite, FastAPI, pytest.
 
 ## Setup
 
 ```
 git clone https://github.com/shivasai1807/opsflo-ai-developer-assignment.git
-cd opsflo-ai-developer-assignment
+cd opsflo-ai-developer-assignment/opsflo-ai-developer-assignment
 python -m venv venv
 venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
 pip install -r task-1-maintenance-agent/requirements.txt
@@ -33,6 +33,22 @@ python main.py
 ```
 
 Type a complaint when asked. The app prints the JSON result and the saved record ID. Empty input is rejected before Gemini is called. If Gemini fails, an error message is shown and nothing is saved.
+
+### HTTP API
+
+```
+python -m uvicorn api:app
+```
+
+Open `http://127.0.0.1:8000/docs` to try it in the browser, or send a request:
+
+```
+curl -X POST http://127.0.0.1:8000/complaints -H "Content-Type: application/json" -d "{\"complaint\": \"Motor wiring is damaged and sparking\"}"
+```
+
+(In Windows PowerShell, use `curl.exe` or the `/docs` page.)
+
+A successful request returns status 201 with `id`, `complaint`, `category`, `priority` and `reason`. An empty complaint, or one over 2000 characters, returns 422. A failed classification returns 502 and saves nothing. The API has no login, so run it on your own computer only.
 
 ## How classification works
 
@@ -85,7 +101,7 @@ Automatic tests (no API calls, temporary database):
 python -m pytest tests/ -v
 ```
 
-12 tests cover model validation, saving and reading records, empty input, and a failed classification saving nothing.
+15 tests cover model validation, saving and reading records, empty input, a failed classification saving nothing, and the API.
 
 Labelled test set (calls Gemini, about 30 seconds):
 
