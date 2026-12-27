@@ -1,0 +1,224 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "right_file_first": "6/6",
+    "correctly_answered_or_refused": "10/10",
+    "failed_gemini_calls": 0
+  },
+  "results": [
+    {
+      "id": 1,
+      "type": "covered",
+      "question": "Why is my conveyor belt vibrating?",
+      "expected_source": "conveyor_belt.txt",
+      "retrieved_chunks": [
+        {
+          "source": "conveyor_belt.txt",
+          "distance": 0.216
+        },
+        {
+          "source": "conveyor_belt.txt",
+          "distance": 0.385
+        },
+        {
+          "source": "conveyor_belt.txt",
+          "distance": 0.452
+        }
+      ],
+      "right_file_first": true,
+      "answer": "Common causes of conveyor vibration are:\n1. Material stuck to pulleys or rollers (source: conveyor_belt.txt).\n2. A damaged or badly made belt splice that hits the idlers (source: conveyor_belt.txt).\n3. Worn pulley bearings (source: conveyor_belt.txt).\n4. Misaligned or seized idler rollers (source: conveyor_belt.txt).\n5. Loose mounting hardware on the frame or drive unit (source: conveyor_belt.txt).\n6. Incorrect belt tension (source: conveyor_belt.txt).",
+      "refused": false,
+      "correct": true
+    },
+    {
+      "id": 2,
+      "type": "covered",
+      "question": "Why is my electric motor overheating?",
+      "expected_source": "electric_motor.txt",
+      "retrieved_chunks": [
+        {
+          "source": "electric_motor.txt",
+          "distance": 0.246
+        },
+        {
+          "source": "electric_motor.txt",
+          "distance": 0.442
+        },
+        {
+          "source": "electric_motor.txt",
+          "distance": 0.541
+        }
+      ],
+      "right_file_first": true,
+      "answer": "A motor overheats when it produces more heat than it can release. Common causes include overload, blocked ventilation, high ambient temperature, voltage imbalance, frequent starting, and failing bearings (source: electric_motor.txt).",
+      "refused": false,
+      "correct": true
+    },
+    {
+      "id": 3,
+      "type": "covered",
+      "question": "How often should process temperature sensors be calibrated?",
+      "expected_source": "sensors.txt",
+      "retrieved_chunks": [
+        {
+          "source": "sensors.txt",
+          "distance": 0.18
+        },
+        {
+          "source": "sensors.txt",
+          "distance": 0.372
+        },
+        {
+          "source": "sensors.txt",
+          "distance": 0.503
+        }
+      ],
+      "right_file_first": true,
+      "answer": "Process temperature sensors should be calibrated every 6 months (source: sensors.txt).",
+      "refused": false,
+      "correct": true
+    },
+    {
+      "id": 4,
+      "type": "covered",
+      "question": "What should I check when hydraulic pump pressure is low?",
+      "expected_source": "hydraulic_pump.txt",
+      "retrieved_chunks": [
+        {
+          "source": "hydraulic_pump.txt",
+          "distance": 0.275
+        },
+        {
+          "source": "hydraulic_pump.txt",
+          "distance": 0.474
+        },
+        {
+          "source": "hydraulic_pump.txt",
+          "distance": 0.608
+        }
+      ],
+      "right_file_first": true,
+      "answer": "When system pressure is more than 10 percent below the rated value, you should check the following in this order:\n1. Oil level in the reservoir. (source: hydraulic_pump.txt)\n2. A blocked suction strainer or collapsed suction hose. (source: hydraulic_pump.txt)\n3. Air in the suction line, shown by foaming oil and a whining noise. (source: hydraulic_pump.txt)\n4. Pump direction of rotation, especially after electrical work. (source: hydraulic_pump.txt)\n5. A relief valve set too low or stuck open. (source: hydraulic_pump.txt)\n6. Internal wear of the pump. (source: hydraulic_pump.txt)",
+      "refused": false,
+      "correct": true
+    },
+    {
+      "id": 5,
+      "type": "covered",
+      "question": "What are the lockout and tagout steps?",
+      "expected_source": "safety.txt",
+      "retrieved_chunks": [
+        {
+          "source": "safety.txt",
+          "distance": 0.393
+        },
+        {
+          "source": "safety.txt",
+          "distance": 0.563
+        },
+        {
+          "source": "safety.txt",
+          "distance": 0.649
+        }
+      ],
+      "right_file_first": true,
+      "answer": "The lockout and tagout steps are:\n1. Tell affected workers about the shutdown. (source: safety.txt)\n2. Stop the equipment using the normal procedure. (source: safety.txt)\n3. Open the isolating device for each energy source. (source: safety.txt)\n4. Fit your personal padlock and a tag showing your name, date and reason. (source: safety.txt)\n5. Release or restrain stored energy, such as pressure, springs and capacitors. (source: safety.txt)\n6. Try to start it to confirm it stays off, then return the control to off. (source: safety.txt)\n7. Test circuits with a voltage tester proven on a known live source. (source: safety.txt)",
+      "refused": false,
+      "correct": true
+    },
+    {
+      "id": 6,
+      "type": "covered",
+      "question": "How often should motor bearings be greased?",
+      "expected_source": "electric_motor.txt",
+      "retrieved_chunks": [
+        {
+          "source": "electric_motor.txt",
+          "distance": 0.242
+        },
+        {
+          "source": "electric_motor.txt",
+          "distance": 0.643
+        },
+        {
+          "source": "electric_motor.txt",
+          "distance": 0.654
+        }
+      ],
+      "right_file_first": true,
+      "answer": "Motor bearings should be greased every 2000 operating hours, or as stated by the manufacturer (source: electric_motor.txt).",
+      "refused": false,
+      "correct": true
+    },
+    {
+      "id": 7,
+      "type": "not_covered",
+      "question": "What is the torque for the conveyor belt bolts?",
+      "expected_source": null,
+      "retrieved_chunks": [
+        {
+          "source": "conveyor_belt.txt",
+          "distance": 0.448
+        },
+        {
+          "source": "conveyor_belt.txt",
+          "distance": 0.516
+        },
+        {
+          "source": "conveyor_belt.txt",
+          "distance": 0.638
+        }
+      ],
+      "right_file_first": null,
+      "answer": "The available maintenance documents do not contain sufficient information to answer this question.",
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": 8,
+      "type": "not_covered",
+      "question": "Which hydraulic pump brand do you recommend?",
+      "expected_source": null,
+      "retrieved_chunks": [
+        {
+          "source": "hydraulic_pump.txt",
+          "distance": 0.653
+        },
+        {
+          "source": "hydraulic_pump.txt",
+          "distance": 0.698
+        },
+        {
+          "source": "hydraulic_pump.txt",
+          "distance": 0.749
+        }
+      ],
+      "right_file_first": null,
+      "answer": "The available maintenance documents do not contain sufficient information to answer this question.",
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": 9,
+      "type": "unrelated",
+      "question": "Who invented the telephone?",
+      "expected_source": null,
+      "retrieved_chunks": [],
+      "right_file_first": null,
+      "answer": "The available maintenance documents do not contain sufficient information to answer this question.",
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": 10,
+      "type": "unrelated",
+      "question": "What is the capital of France?",
+      "expected_source": null,
+      "retrieved_chunks": [],
+      "right_file_first": null,
+      "answer": "The available maintenance documents do not contain sufficient information to answer this question.",
+      "refused": true,
+      "correct": true
+    }
+  ]
+}
