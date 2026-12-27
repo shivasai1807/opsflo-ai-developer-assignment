@@ -17,14 +17,16 @@ Replace any roller that is seized, noisy or has a flat spot.
 
 Vibration Troubleshooting
 Measure vibration on the drive pulley bearing housings with a vibration meter. A reading above 4.5 mm/s RMS needs investigation, and a reading above 7.1 mm/s RMS means the conveyor must be stopped.
+
+Vibration Causes and Checks
 Common causes of conveyor vibration are:
-1. Material stuck to pulleys or rollers, which makes them unbalanced.
+1. Material stuck to pulleys or rollers.
 2. A damaged or badly made belt splice that hits the idlers.
 3. Worn pulley bearings.
 4. Misaligned or seized idler rollers.
 5. Loose mounting hardware on the frame or drive unit.
 6. Incorrect belt tension.
-Clean the pulleys and rollers first, because build-up is the easiest cause to fix. Then check the splice, the bearings, the rollers and the tension in that order.
+Clean the pulleys and rollers first, because build-up is the easiest cause to fix. Then check the splice, bearings, rollers and tension.
 
 Records
 Write down every inspection, adjustment and part replacement in the maintenance log, with the date and the name of the technician. Keep these records for at least 2 years.
