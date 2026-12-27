@@ -6,43 +6,55 @@ from pathlib import Path
 
 from config import MODEL_NAME
 from main import answer_question, ensure_database
+from retriever import retrieve_chunks
 
 BASE_DIR = Path(__file__).resolve().parent
 INPUT_FILE = BASE_DIR / "sample_inputs" / "questions.json"
 OUTPUT_FILE = BASE_DIR / "sample_outputs" / "results.json"
 DELAY_SECONDS = 3
+ATTEMPTS = 3
+RETRY_SECONDS = 30
+
+
+def ask_with_retry(question):
+    """Ask a question, trying again if the Gemini call fails."""
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            return answer_question(question)
+        except Exception as error:
+            if attempt == ATTEMPTS:
+                raise
+            print(f"     Attempt {attempt} failed, retrying: {str(error)[:80]}")
+            time.sleep(RETRY_SECONDS)
 
 
 def run_question(sample):
     """Answer one sample question and check it against what was expected."""
     result = dict(sample)
+
+    # Retrieval is local, so score it even if Gemini fails later.
+    chunks = retrieve_chunks(sample["question"])
+    expected = sample["expected_source"]
+    result["retrieved_chunks"] = [
+        {"source": c["source"], "distance": round(c["distance"], 3)} for c in chunks
+    ]
+    result["right_file_first"] = (
+        bool(chunks) and chunks[0]["source"] == expected if expected else None
+    )
+
     try:
-        response = answer_question(sample["question"])
+        response = ask_with_retry(sample["question"])
     except Exception as error:
         result.update(error=str(error), correct=False)
         return result
 
-    chunks = response["chunks"]
-    top_source = chunks[0]["source"] if chunks else None
-
-    if sample["expected_source"]:
-        right_file_first = top_source == sample["expected_source"]
-        correct = not response["refused"] and (
-            sample["expected_source"] in response["answer"]
-        )
+    if expected:
+        correct = not response["refused"] and expected in response["answer"]
     else:
-        right_file_first = None
         correct = response["refused"]
 
     result.update(
-        answer=response["answer"],
-        refused=response["refused"],
-        retrieved_chunks=[
-            {"source": c["source"], "distance": round(c["distance"], 3)}
-            for c in chunks
-        ],
-        right_file_first=right_file_first,
-        correct=correct,
+        answer=response["answer"], refused=response["refused"], correct=correct
     )
     return result
 
@@ -69,6 +81,7 @@ def main():
         "correctly_answered_or_refused": (
             f"{sum(r['correct'] for r in results)}/{len(results)}"
         ),
+        "failed_gemini_calls": sum("error" in r for r in results),
     }
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -84,6 +97,7 @@ def main():
         "Correctly answered or refused: "
         f"{summary['correctly_answered_or_refused']}"
     )
+    print(f"Failed Gemini calls: {summary['failed_gemini_calls']}")
 
 
 if __name__ == "__main__":
