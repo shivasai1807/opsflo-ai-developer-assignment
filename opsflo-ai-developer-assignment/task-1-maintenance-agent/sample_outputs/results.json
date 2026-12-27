@@ -15,7 +15,7 @@
         "expected_priority": "Medium",
         "category": "Mechanical",
         "priority": "Medium",
-        "reason": "The conveyor belt is slipping and running slowly, indicating a mechanical performance issue.",
+        "reason": "The conveyor belt is experiencing movement issues causing reduced performance.",
         "category_match": true,
         "priority_match": true
     },
@@ -25,7 +25,7 @@
         "expected_priority": "Medium",
         "category": "Sensor",
         "priority": "Medium",
-        "reason": "The issue involves a temperature sensor failing to provide readings, which is classified as a sensor problem with medium priority.",
+        "reason": "The issue involves a temperature sensor failing to provide readings, which is classified as a medium priority sensor problem.",
         "category_match": true,
         "priority_match": true
     },
@@ -35,7 +35,7 @@
         "expected_priority": "Low",
         "category": "Mechanical",
         "priority": "Low",
-        "reason": "The complaint describes a minor noise from a moving part, which is a mechanical issue with low priority.",
+        "reason": "The complaint describes a minor noise from a moving part, which is a low priority mechanical issue.",
         "category_match": true,
         "priority_match": true
     },
@@ -45,7 +45,7 @@
         "expected_priority": "High",
         "category": "Electrical",
         "priority": "High",
-        "reason": "The issue involves power loss in the control panel and has stopped the production line.",
+        "reason": "Power issue causing the production line to stop.",
         "category_match": true,
         "priority_match": true
     },
@@ -55,7 +55,7 @@
         "expected_priority": "Medium",
         "category": "Unknown",
         "priority": "Low",
-        "reason": "The complaint is too vague to determine a specific cause or priority.",
+        "reason": "The complaint is too vague to identify the specific category or priority.",
         "category_match": true,
         "priority_match": false
     },
@@ -65,7 +65,7 @@
         "expected_priority": "High",
         "category": "Electrical",
         "priority": "High",
-        "reason": "The burnt cable represents an electrical issue and poses a serious safety risk.",
+        "reason": "Burnt cable indicates an electrical wiring issue and poses a serious safety risk.",
         "category_match": false,
         "priority_match": true
     },
@@ -75,7 +75,7 @@
         "expected_priority": "High",
         "category": "Mechanical",
         "priority": "High",
-        "reason": "An oil leak on a hydraulic press involves moving parts and fluid systems presenting a potential safety risk and machine stoppage.",
+        "reason": "Fluid leaks on the press represent a mechanical failure that poses a safety hazard and stops machine operation.",
         "category_match": true,
         "priority_match": true
     },
@@ -85,7 +85,7 @@
         "expected_priority": "Medium",
         "category": "Electrical",
         "priority": "High",
-        "reason": "Voltage fluctuations in the panel relate to electrical circuits and pose a safety risk.",
+        "reason": "Voltage fluctuations in the electrical panel pose a safety risk and potential equipment failure.",
         "category_match": true,
         "priority_match": false
     },
@@ -95,7 +95,7 @@
         "expected_priority": "Medium",
         "category": "Sensor",
         "priority": "Medium",
-        "reason": "The proximity sensor is experiencing faulty readings, resulting in reduced performance.",
+        "reason": "The proximity sensor is experiencing intermittent false readings, which indicates a failed or faulty sensor.",
         "category_match": true,
         "priority_match": true
     }
