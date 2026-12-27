@@ -1,0 +1,32 @@
+HYDRAULIC PUMP MAINTENANCE GUIDE
+
+Safety Before Work
+Stop the pump, lock out its power supply and release all stored pressure, including accumulators, before you loosen any fitting.
+
+Oil Level Checks
+Check the reservoir oil level every day before start-up, with all cylinders retracted. The level must be between the minimum and maximum marks on the sight glass.
+Use only the oil grade specified for the machine. The normal operating oil temperature is 40 to 60 degrees Celsius. Stop the pump if the oil temperature goes above 70 degrees Celsius.
+Milky oil means water contamination. Dark oil with a burnt smell means the oil has overheated.
+
+Low Pressure Troubleshooting
+System pressure that is more than 10 percent below the rated value needs investigation. Check the following in order:
+1. Oil level in the reservoir.
+2. A blocked suction strainer or a collapsed suction hose.
+3. Air entering the suction line, shown by foaming oil and a whining noise.
+4. Pump direction of rotation, especially after electrical work.
+5. A relief valve that is set too low or stuck open.
+6. Internal wear of the pump.
+Do not raise the relief valve setting above the rated system pressure to hide a fault.
+
+Leak Detection
+Inspect hoses, fittings, seals and the pump shaft every week. Wipe each joint clean, run the system and look again for fresh oil.
+Never search for a leak with your hand. Use a piece of cardboard, because high-pressure oil can penetrate the skin. An oil injection injury needs hospital treatment immediately, even if the wound looks small.
+Replace any hose that is cracked, blistered or chafed down to the reinforcement. Replace hoses at least every 6 years.
+
+Filter Replacement
+Replace the return line filter every 500 operating hours, or sooner if the clogging indicator turns red. Replace the reservoir breather filter every 1000 operating hours.
+On a new or rebuilt system, replace the return line filter after the first 50 hours.
+Before fitting a new filter, check that its part number and micron rating match the old one. Inspect the old element for metal particles, which indicate pump wear.
+
+Oil Analysis
+Send an oil sample for analysis every 3 months. Take the sample while the oil is warm and the system has just been running.
