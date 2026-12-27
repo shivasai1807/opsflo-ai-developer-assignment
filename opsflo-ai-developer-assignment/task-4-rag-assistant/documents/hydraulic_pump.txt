@@ -9,14 +9,14 @@ Use only the oil grade specified for the machine. The normal operating oil tempe
 Milky oil means water contamination. Dark oil with a burnt smell means the oil has overheated.
 
 Low Pressure Troubleshooting
-System pressure that is more than 10 percent below the rated value needs investigation. Check the following in order:
+System pressure more than 10 percent below the rated value needs investigation. Check in this order:
 1. Oil level in the reservoir.
-2. A blocked suction strainer or a collapsed suction hose.
-3. Air entering the suction line, shown by foaming oil and a whining noise.
+2. A blocked suction strainer or collapsed suction hose.
+3. Air in the suction line, shown by foaming oil and a whining noise.
 4. Pump direction of rotation, especially after electrical work.
-5. A relief valve that is set too low or stuck open.
+5. A relief valve set too low or stuck open.
 6. Internal wear of the pump.
-Do not raise the relief valve setting above the rated system pressure to hide a fault.
+Never raise the relief valve above the rated pressure to hide a fault.
 
 Leak Detection
 Inspect hoses, fittings, seals and the pump shaft every week. Wipe each joint clean, run the system and look again for fresh oil.
