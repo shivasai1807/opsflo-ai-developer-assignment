@@ -1,0 +1,29 @@
+TEMPERATURE SENSOR MAINTENANCE GUIDE
+
+Calibration Intervals
+Calibrate temperature sensors used for process control every 6 months. Calibrate sensors used only for indication every 12 months.
+Calibrate a sensor immediately after it has been replaced, repaired, dropped or exposed to temperatures outside its rated range.
+The allowed error for process control sensors is plus or minus 1 degree Celsius.
+
+Temperature Sensor Calibration
+Calibrate by comparing the sensor with a certified reference thermometer. Use at least two points that cover the normal working range.
+For the low point, use an ice bath of crushed ice and clean water at 0 degrees Celsius. For the high point, use a dry block calibrator or a stirred bath.
+Wait at least 5 minutes at each point for the reading to become stable. Record both the reading before adjustment and the reading after adjustment.
+
+Sensor Signals
+A PT100 sensor measures 100 ohms at 0 degrees Celsius and about 138.5 ohms at 100 degrees Celsius.
+A transmitter with a 4 to 20 mA output gives 4 mA at the bottom of its range and 20 mA at the top. A signal below 3.6 mA usually means a broken wire or a failed transmitter.
+
+Wiring Checks
+Switch off the loop power before you touch any terminal. Check that terminals are tight, clean and free of corrosion.
+Look for damaged insulation, crushed cable and water inside the terminal box. Ground the cable shield at one end only, normally at the control panel end, to avoid ground loops.
+Run sensor cables at least 300 mm away from power cables to reduce electrical noise.
+Thermocouples must use the matching type of extension cable. Reversed polarity makes the reading fall when the temperature rises.
+
+Reading Accuracy
+If a reading is wrong, first compare it with a portable reference thermometer at the same location.
+A reading that jumps quickly is usually caused by a loose connection or electrical noise. A reading that drifts slowly over weeks is usually caused by sensor ageing or moisture.
+A sensor that responds slowly may have a dirty sheath or poor contact inside the thermowell. Clean the sheath and make sure the sensor touches the bottom of the thermowell.
+
+Records
+Attach a label to each calibrated sensor showing the calibration date and the next due date. Replace a sensor that fails calibration twice in a row.
