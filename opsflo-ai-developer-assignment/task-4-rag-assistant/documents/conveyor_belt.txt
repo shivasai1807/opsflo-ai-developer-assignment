@@ -1,0 +1,30 @@
+CONVEYOR BELT MAINTENANCE GUIDE
+
+Inspection Schedule
+Walk along the conveyor once every day and look for torn edges, material spillage and unusual noise.
+Carry out a full conveyor inspection every 30 days. It covers the belt surface, splices, idlers, pulleys, bearings, scrapers and guards.
+Replace the belt if the top cover has worn to less than 1.5 mm or if the reinforcing fabric is visible.
+
+Belt Tension Adjustment
+Belt sag between two carrying idlers should be about 2 percent of the idler spacing. For idlers 1000 mm apart, this is about 20 mm.
+A loose belt slips on the drive pulley and sags. An overtight belt overloads bearings and stretches splices.
+Isolate and lock out the conveyor before you adjust tension. Turn both take-up screws by the same amount, one quarter turn at a time. Then run the belt and observe it for 10 minutes.
+
+Roller Alignment
+Every idler roller must sit square to the belt centre line. The allowed misalignment is 3 mm across the width of the roller frame.
+If the belt drifts to one side, adjust the idler just before the point of drift. Move it no more than 5 mm at a time, and allow three full belt revolutions before you judge the result.
+Replace any roller that is seized, noisy or has a flat spot.
+
+Vibration Troubleshooting
+Measure vibration on the drive pulley bearing housings with a vibration meter. A reading above 4.5 mm/s RMS needs investigation, and a reading above 7.1 mm/s RMS means the conveyor must be stopped.
+Common causes of conveyor vibration are:
+1. Material stuck to pulleys or rollers, which makes them unbalanced.
+2. A damaged or badly made belt splice that hits the idlers.
+3. Worn pulley bearings.
+4. Misaligned or seized idler rollers.
+5. Loose mounting hardware on the frame or drive unit.
+6. Incorrect belt tension.
+Clean the pulleys and rollers first, because build-up is the easiest cause to fix. Then check the splice, the bearings, the rollers and the tension in that order.
+
+Records
+Write down every inspection, adjustment and part replacement in the maintenance log, with the date and the name of the technician. Keep these records for at least 2 years.
