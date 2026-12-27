@@ -1,0 +1,12 @@
+[
+  {"id": 1, "type": "covered", "question": "Why is my conveyor belt vibrating?", "expected_source": "conveyor_belt.txt"},
+  {"id": 2, "type": "covered", "question": "Why is my electric motor overheating?", "expected_source": "electric_motor.txt"},
+  {"id": 3, "type": "covered", "question": "How often should process temperature sensors be calibrated?", "expected_source": "sensors.txt"},
+  {"id": 4, "type": "covered", "question": "What should I check when hydraulic pump pressure is low?", "expected_source": "hydraulic_pump.txt"},
+  {"id": 5, "type": "covered", "question": "What are the lockout and tagout steps?", "expected_source": "safety.txt"},
+  {"id": 6, "type": "covered", "question": "How often should motor bearings be greased?", "expected_source": "electric_motor.txt"},
+  {"id": 7, "type": "not_covered", "question": "What is the torque for the conveyor belt bolts?", "expected_source": null},
+  {"id": 8, "type": "not_covered", "question": "Which hydraulic pump brand do you recommend?", "expected_source": null},
+  {"id": 9, "type": "unrelated", "question": "Who invented the telephone?", "expected_source": null},
+  {"id": 10, "type": "unrelated", "question": "What is the capital of France?", "expected_source": null}
+]
