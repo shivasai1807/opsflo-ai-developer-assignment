@@ -13,12 +13,12 @@ Wait at least 5 minutes at each point for the reading to become stable. Record b
 Sensor Signals
 A PT100 sensor measures 100 ohms at 0 degrees Celsius and about 138.5 ohms at 100 degrees Celsius.
 A transmitter with a 4 to 20 mA output gives 4 mA at the bottom of its range and 20 mA at the top. A signal below 3.6 mA usually means a broken wire or a failed transmitter.
+Thermocouples must use the matching type of extension cable. Reversed polarity makes the reading fall when the temperature rises.
 
 Wiring Checks
 Switch off the loop power before you touch any terminal. Check that terminals are tight, clean and free of corrosion.
 Look for damaged insulation, crushed cable and water inside the terminal box. Ground the cable shield at one end only, normally at the control panel end, to avoid ground loops.
 Run sensor cables at least 300 mm away from power cables to reduce electrical noise.
-Thermocouples must use the matching type of extension cable. Reversed polarity makes the reading fall when the temperature rises.
 
 Reading Accuracy
 If a reading is wrong, first compare it with a portable reference thermometer at the same location.
