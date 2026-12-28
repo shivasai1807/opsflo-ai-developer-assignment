@@ -1,0 +1,4 @@
+# Installs both tasks plus the web app.
+-r opsflo-ai-developer-assignment/task-1-maintenance-agent/requirements.txt
+-r opsflo-ai-developer-assignment/task-4-rag-assistant/requirements.txt
+streamlit==1.69.0
